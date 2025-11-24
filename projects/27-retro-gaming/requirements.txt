@@ -1,0 +1,2 @@
+# RetroPie installed via custom image or install script
+# No Python requirements for retro gaming setup

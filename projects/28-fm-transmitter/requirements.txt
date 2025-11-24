@@ -1,0 +1,5 @@
+# FM transmitter uses compiled C programs
+# No Python requirements for basic FM transmission
+
+# Optional: For web interface or automation
+Flask>=3.0.0

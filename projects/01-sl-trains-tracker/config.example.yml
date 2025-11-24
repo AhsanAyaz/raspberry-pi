@@ -1,0 +1,76 @@
+# SL Trains Tracker Configuration
+
+sl_api:
+  # Get your API key from: https://www.trafiklab.se/
+  # Subscribe to "SL Realtidsinformation 4" API
+  key: "YOUR_API_KEY_HERE"
+
+  # Station Site ID for Barkarby: 1415
+  # Find other stations at: https://www.trafiklab.se/api/trafiklab-apis/sl/stops-and-lines-2/
+  site_id: 1415
+
+  # How many minutes ahead to check for trains
+  time_window: 60
+
+  # How often to poll the API (seconds)
+  poll_interval: 30
+
+led:
+  # GPIO pin number (BCM numbering)
+  gpio_pin: 17
+
+  # Start flashing LED when train is this many minutes away
+  alert_minutes: 5
+
+  # Flash patterns (Hz)
+  flash_slow: 1    # 5+ minutes away
+  flash_medium: 2  # 2-5 minutes away
+  flash_fast: 4    # < 2 minutes away
+
+train_filter:
+  # Filter by specific train lines (empty list = all lines)
+  # Example: ["36", "40"] for lines 36 and 40 only
+  lines: []
+
+  # Filter by direction (0, 1, 2)
+  # Empty list = all directions
+  # Example: ["1"] for only direction 1
+  directions: []
+
+  # Exclude certain destinations (case-insensitive substring match)
+  # Example: ["Bålsta"] to exclude trains going to Bålsta
+  exclude_destinations: []
+
+web:
+  # Enable web dashboard
+  enabled: true
+
+  # Port for web interface
+  port: 8080
+
+  # Allow access from other devices on network
+  host: "0.0.0.0"
+
+logging:
+  # Log level: DEBUG, INFO, WARNING, ERROR
+  level: "INFO"
+
+  # Log file path (null = console only)
+  file: "/var/log/sl-tracker.log"
+
+  # Keep train history for dashboard
+  history_size: 100
+
+alerts:
+  # Announcement text-to-speech (requires espeak)
+  tts_enabled: false
+
+  # Only alert during these hours (24-hour format)
+  # Empty = always active
+  active_hours:
+    start: 6
+    end: 23
+
+  # Days of week to be active (1=Monday, 7=Sunday)
+  # Empty = all days
+  active_days: [1, 2, 3, 4, 5]  # Weekdays only

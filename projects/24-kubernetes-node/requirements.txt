@@ -1,0 +1,5 @@
+# Kubernetes/K3s installed via shell scripts
+# No Python requirements for K8s cluster
+
+# Optional: For custom controllers/operators
+kubernetes>=28.0.0

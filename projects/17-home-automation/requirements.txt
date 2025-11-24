@@ -1,0 +1,4 @@
+# Home Assistant is typically installed via Docker or as OS
+# For development/custom components:
+homeassistant>=2023.0.0
+paho-mqtt>=1.6.1

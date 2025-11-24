@@ -1,0 +1,2 @@
+# Plex/Jellyfin installed via package managers
+# No Python requirements for basic media server

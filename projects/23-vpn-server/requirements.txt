@@ -1,0 +1,2 @@
+# WireGuard/PiVPN installed via package manager
+# No Python requirements for basic VPN setup

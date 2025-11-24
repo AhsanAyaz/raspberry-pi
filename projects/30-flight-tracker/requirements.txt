@@ -1,0 +1,7 @@
+# dump1090 installed via apt or compiled from source
+# RTL-SDR libraries installed via apt
+
+# Optional: For custom scripts/analysis
+requests>=2.31.0
+matplotlib>=3.7.0
+numpy>=1.24.0

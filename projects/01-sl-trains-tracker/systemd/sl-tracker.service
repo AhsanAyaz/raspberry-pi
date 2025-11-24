@@ -1,0 +1,22 @@
+[Unit]
+Description=SL Trains Tracker with LED Alert
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/raspberry-pi/projects/01-sl-trains-tracker
+ExecStart=/usr/bin/python3 /home/pi/raspberry-pi/projects/01-sl-trains-tracker/src/train_tracker.py --daemon
+Restart=always
+RestartSec=10
+
+# Environment
+Environment="PYTHONUNBUFFERED=1"
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

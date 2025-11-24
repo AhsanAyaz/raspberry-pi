@@ -1,0 +1,4 @@
+picamera>=1.13
+RPi.GPIO>=0.7.1
+Pillow>=10.0.0
+Flask>=3.0.0

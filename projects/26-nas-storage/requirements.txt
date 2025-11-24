@@ -1,0 +1,2 @@
+# NAS software installed via package managers or web installers
+# No Python requirements for basic NAS setup

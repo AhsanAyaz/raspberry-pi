@@ -1,0 +1,5 @@
+picamera>=1.13
+opencv-python>=4.8.0
+Flask>=3.0.0
+Pillow>=10.0.0
+RPi.GPIO>=0.7.1

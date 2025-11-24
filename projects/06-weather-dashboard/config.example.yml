@@ -1,0 +1,10 @@
+api:
+  key: "YOUR_OPENWEATHERMAP_API_KEY"
+  city: "Stockholm"
+  country: "SE"
+  units: "metric"
+
+update_interval: 600
+
+display:
+  web_port: 5000

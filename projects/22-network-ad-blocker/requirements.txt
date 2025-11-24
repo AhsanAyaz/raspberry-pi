@@ -1,0 +1,5 @@
+# Pi-hole is installed via shell script
+# No Python requirements for basic setup
+
+# Optional: For custom monitoring/integration
+requests>=2.31.0

@@ -1,0 +1,22 @@
+sensor:
+  type: "DHT22"  # DHT11 or DHT22
+  gpio_pin: 4
+  read_interval: 60  # seconds
+
+logging:
+  enabled: true
+  file: "data/temp_humidity.csv"
+  retention_days: 30
+
+alerts:
+  enabled: false
+  temp_high: 30  # °C
+  temp_low: 15   # °C
+  humidity_high: 80  # %
+  humidity_low: 30   # %
+  email: "your@email.com"
+
+web:
+  enabled: true
+  port: 5000
+  host: "0.0.0.0"
